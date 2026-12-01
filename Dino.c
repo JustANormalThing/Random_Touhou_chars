@@ -68,7 +68,27 @@ int main(void)
         {"Iku Nagae","Imgs/MyPrincess.png"}, 
         {"Tenshi Hinanawi","Imgs/TheBestOne.png","Tenshi Hinanawi  is a celestial who is the Eldest Daughter  of the Hinanawi clan. She first appeared as the main antagonist and final possible opponent for most story scenarios in Scarlet Weather Rhapsody, as well as a playable character. She later became a playable character in the versus mode of Touhou Hisoutensoku and fully appeared again as a playable character, or possible opponent, in Antinomy of Common Flowers."},//44
         {"Tenshi Hinanawi","Imgs/ShesOneOFMyFavs_So.png","Tenshi Hinanawi  is a celestial who is the Eldest Daughter  of the Hinanawi clan. She first appeared as the main antagonist and final possible opponent for most story scenarios in Scarlet Weather Rhapsody, as well as a playable character. She later became a playable character in the versus mode of Touhou Hisoutensoku and fully appeared again as a playable character, or possible opponent, in Antinomy of Common Flowers."},
-        {"Tenshi Hinanawi","Imgs/MoreTenshi.png","Tenshi Hinanawi  is a celestial who is the Eldest Daughter  of the Hinanawi clan. She first appeared as the main antagonist and final possible opponent for most story scenarios in Scarlet Weather Rhapsody, as well as a playable character. She later became a playable character in the versus mode of Touhou Hisoutensoku and fully appeared again as a playable character, or possible opponent, in Antinomy of Common Flowers."} //46
+        {"Tenshi Hinanawi","Imgs/MoreTenshi.png","Tenshi Hinanawi  is a celestial who is the Eldest Daughter  of the Hinanawi clan. She first appeared as the main antagonist and final possible opponent for most story scenarios in Scarlet Weather Rhapsody, as well as a playable character. She later became a playable character in the versus mode of Touhou Hisoutensoku and fully appeared again as a playable character, or possible opponent, in Antinomy of Common Flowers."}. //46
+        Kisume
+        Yamame Kurodani
+        Parsee Mizuhashi
+        Yuugi Hoshiguma
+        Satori Komeiji
+        Rin Kaenbyou
+        Utsuho Reiuji
+        Koishi Komeiji
+        Nazrin
+        Kogasa Tatara
+        Ichirin Kumoi
+        Unzan
+        Minamitsu Murasa
+        Shou Toramaru
+        Byakuren Hijiri
+        Nue Houjuu
+        Hatate Himekaidou
+        Star Sapphire
+        Luna Child
+        Sunny Milk
 
         
         
