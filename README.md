@@ -67,3 +67,7 @@ Hinanawi Tenshi (Tenshi Hinanawi) - Touhou - Mobile Wallpaper by Aka Tonbo
 Hinanawi Tenshi (Tenshi Hinanawi) - Touhou - Image by Tsune
 
 Touhou wiki for info - https://en.touhouwiki.net/wiki/Touhou_Wiki
+
+Houjuu Nue (Nue Hōjū) - Touhou - Mobile Wallpaper by Sheya #2218838
+
+Houjuu Nue (Nue Hōjū) - Touhou - Wallpaper by Papang #2916715
