@@ -1,5 +1,5 @@
 ## About project
-This project generates a random touhou chars, with there png and info abo theam.
+This project generates a random touhou chars, with there png and info about them.
 
 ## Geting started
 Linux was not tested.
@@ -31,7 +31,7 @@ gcc Dino.c -o Dino.exe -I"C:\Users\Admin\Desktop\NEWTEST\SMALL_PROJECT\SDL3-3.4.
 ```
 This shoud be in one line.
 
-Also your change to your own path to project.
+Also change to your own path to the project.
 
 If this does not work, try using differnt sdl3 mingw version.
 
