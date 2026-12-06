@@ -35,7 +35,7 @@ Also change to your own path to the project.
 
 If this does not work, try using differnt sdl3 mingw version.
 
-If code does not work, make a bug report to be fair it shoud work maybe, I hope.
+If code does not work make a bug report, to be fair it shoud work maybe, I hope.
 
 
 ## Credit

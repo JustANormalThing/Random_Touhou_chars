@@ -90,7 +90,13 @@ int main(void)
         {"Hatate Himekaidou","Imgs/MyPrincess.png"}, 
         {"Star Sapphire","Imgs/MyPrincess.png"}, 
         {"Luna Child","Imgs/MyPrincess.png"}, 
-        {"Sunny Milk","Imgs/MyPrincess.png"} //68
+        {"Sunny Milk","Imgs/MyPrincess.png"},
+        {"Kyouko Kasodani","Imgs/CuteShortAndLoud"},
+        {"Kogasa Tatara", "Boo"}, //70
+        {"Yoshika Miyako","Undead"}, //71
+        {"Seiga Kaku", "Wicked_Hermit"}, //72
+        {"Soga no Tojiko","ReadHerQuets"}, //73
+        {"Mononobe no Futo","SheDoesThings"} //74
 
         
         
