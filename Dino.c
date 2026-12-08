@@ -5,7 +5,7 @@
 #include <SDL3/SDL.h>
 #include <SDL3_image/SDL_image.h>
 
-#define NUM_CHARACTERS  70
+#define NUM_CHARACTERS  84
 
 typedef struct {
     const char *name;
@@ -22,7 +22,7 @@ int main(void)
     }
 
     Character chars[NUM_CHARACTERS] = {
-        {"Reimu Hakurei","Imgs/re.png","Reimu Hakurei (博麗 霊夢 Hakurei Reimu) is the main protagonist of the Touhou Project series along with the deuteragonist, Marisa Kirisame. As the shrine maiden of the Hakurei Shrine, she manages the Great Hakurei Barrier of Gensokyo and exterminates troublesome youkai."},
+        {"Reimu Hakurei","Imgs/re_one_of_fav.png","Reimu Hakurei (博麗 霊夢 Hakurei Reimu) is the main protagonist of the Touhou Project series along with the deuteragonist, Marisa Kirisame. As the shrine maiden of the Hakurei Shrine, she manages the Great Hakurei Barrier of Gensokyo and exterminates troublesome youkai."},
         {"Marisa Kirisame","Imgs/Ma.png","Marisa Kirisame (霧雨 魔理沙 Kirisame Marisa) is an ordinary human magician who specializes in light and heat magic and currently resides in the Forest of Magic. She is considered to be the deuteragonist of the Touhou Project series along with the main protagonist, Reimu Hakurei."},
         {"Rumia","Imgs/Ru.png"},
         {"Daiyousei","Imgs/3pixels_char1.png"},
@@ -31,8 +31,8 @@ int main(void)
         {"Koakuma","Imgs/SecondOne.png"},
         {"Patchouli Knowledge","Imgs/Book.png"},
         {"Sakuya Izayoi", "Imgs/Knife.png"},
-        {"Remillia Scarlet","Imgs/Remi.png"},
-        {"Flandre Scarlet","Imgs/TasyFoodName.png"},
+        {"Remillia Scarlet","Imgs/Remi_one_of_fav.png"},
+        {"Flandre Scarlet","Imgs/TasyFoodName_one_of_fav.png"},
         {"Letty Whiterock","Imgs/WinterOne.png"},
         {"Chen","Imgs/Cat.png"},
         {"Alice Margatroid","Imgs/Aris.png"},
@@ -54,15 +54,15 @@ int main(void)
         {"Kaguya Houraisan","Imgs/MyPrincess.png"},
         {"Fujiwara no Mokou","Imgs/TheFireOne.png"},//30
         {"Aya Shameimaru","Imgs/CameraOne.png"}, 
-        {"Medicine Melancholy","Imgs/Small_Princess.png"},
+        {"Medicine Melancholy","Imgs/Small_Princess.png","Medicine Melancholy (メディスン・メランコリー Medisun Merankorii) is a doll youkai capable of manipulating poison who became a youkai after being left surrounded by poisonous lilies-of-the-valley on the Hill of the Nameless. Medicine first appeared in Phantasmagoria of Flower View as a playable character and possible opponent."},
         {"Yuuka Kazami","Imgs/Flowers.png"},
         {"Komachi Onozuka","Imgs/HmmmLazy.png"},
         {"Eiki Shiki, Yamaxanadu","Imgs/SheBecameShort.png"},
         {"Shizuha Aki","Imgs/leafs.png"},
         {"Minoriko Aki","Imgs/Food.png"},
-        {"Hina Kagiyama","Imgs/MyPrincess.png"},
-        {"Nitori Kawashiro","Imgs/MyPrincess.png"},
-        {"Momiji Inubashiri","Imgs/MyPrincess.png"},
+        {"Hina Kagiyama","Imgs/Spin.png"},
+        {"Nitori Kawashiro","Imgs/Shorty.png"},
+        {"Momiji Inubashiri","Imgs/Wolf_Tengu.png"},
         {"Sanae Kochiya","Imgs/GreenReimu(Original).png","Sanae Kochiya (東風谷 早苗 Kochiya Sanae) is a human and a living god, descended from the goddess Suwako Moriya. Originally from the Outside World, she migrated to Gensokyo together with the Moriya Shrine and its two resident goddesses: Kanako Yasaka and Suwako Moriya. At the shrine, Sanae serves a role similar to that of a Shrine Maiden, tasked with maintaining rituals and gathering faith for the Moriya Shrine, which has moved atop Youkai Mountain.She first appeared as the Stage 5 boss of Mountain of Faith, later reappearing as the Extra Stage midboss of Subterranean Animism. Since Undefined Fantastic Object, she has been a playable character in multiple games, including Touhou Hisoutensoku, Ten Desires, Legacy of Lunatic Kingdom, Unconnected Marketeers, and Unfinished Dream of All Living Ghost. Outside the games, she also appears as a secondary character in the manga Wild and Horned Hermit and a minor character in other manga series."},
         {"Kanako Yasaka","Imgs/MyPrincess.png"},
         {"Suwako Moriya","Imgs/MyPrincess.png","Suwako Moriya is the original goddess of the Moriya Shrine that now officially belongs to Kanako Yasaka but in Suwako's words she handles most of the divine services while Kanako and the shrine maiden, Sanae Kochiya, handle the sales and the duties of gathering faith.Suwako first appeared as the Extra Stage boss of Mountain of Faith and also became a playable character, or possible opponent, in Touhou Hisoutensoku."},
@@ -96,7 +96,16 @@ int main(void)
         {"Yoshika Miyako","Undead"}, //71
         {"Seiga Kaku", "Wicked_Hermit"}, //72
         {"Soga no Tojiko","ReadHerQuets"}, //73
-        {"Mononobe no Futo","SheDoesThings"} //74
+        {"Mononobe no Futo","SheDoesThings"},//74
+        {"Toyosatomimi no Miko","RealyCute"},
+        {"Mamizou Futatsuiwa","She_Is_Everywere"},
+        {"Hata no Kokoro","Koishi_Friend_Well_Kinda_Not_Really"},  // 77
+        {"Wakasagihime","Fih"}, //78
+        {"Sekibanki","Flying_Head"},
+        {"Kagerou Imaizumi","Wolf_Base_Girl"},
+        {"Benben Tsukumo","IDK"}, //81
+        {"Yatsuhashi Tsukumo","IDK"}, //82
+        {"Seija Kijin","Also_One_Of_Favs","Seija Kijin (鬼人 正邪 Kijin Seija) is an amanojaku with the power to turn over anything. She is a rebellious youkai that often causes trouble in Gensokyo such as in Double Dealing Character when she tried to overthrow society and make the weak rule over the strong. Seija first appeared in Double Dealing Character as the midboss and boss of Stage 5 as well as the midboss of Stage 6 in the same game. She then became a playable character as the main protagonist of Impossible Spell Card and the minigame Gold Rush."} //83
 
         
         
