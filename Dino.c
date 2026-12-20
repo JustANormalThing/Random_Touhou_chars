@@ -105,7 +105,14 @@ int main(void)
         {"Kagerou Imaizumi","Wolf_Base_Girl"},
         {"Benben Tsukumo","IDK"}, //81
         {"Yatsuhashi Tsukumo","IDK"}, //82
-        {"Seija Kijin","Also_One_Of_Favs","Seija Kijin (鬼人 正邪 Kijin Seija) is an amanojaku with the power to turn over anything. She is a rebellious youkai that often causes trouble in Gensokyo such as in Double Dealing Character when she tried to overthrow society and make the weak rule over the strong. Seija first appeared in Double Dealing Character as the midboss and boss of Stage 5 as well as the midboss of Stage 6 in the same game. She then became a playable character as the main protagonist of Impossible Spell Card and the minigame Gold Rush."} //83
+        {"Seija Kijin","Also_One_Of_Favs","Seija Kijin (鬼人 正邪 Kijin Seija) is an amanojaku with the power to turn over anything. She is a rebellious youkai that often causes trouble in Gensokyo such as in Double Dealing Character when she tried to overthrow society and make the weak rule over the strong. Seija first appeared in Double Dealing Character as the midboss and boss of Stage 5 as well as the midboss of Stage 6 in the same game. She then became a playable character as the main protagonist of Impossible Spell Card and the minigame Gold Rush."},
+        {"Shinmyoumaru Sukuna","Really_Small"},
+        {"Raiko Horikawa","IDK"},
+        {"Kasen Ibaraki","Wild_Hermit_Or_Oni"},
+        {"Sumireko Usami","Cool_One"},
+        {"Watatsuki no Yorihime","IDK",}
+        {"Watatsuki no Toyohime","idk"},
+        {"Reisen","idk"} //89
 
         
         

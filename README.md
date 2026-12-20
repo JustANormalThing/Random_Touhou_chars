@@ -17,7 +17,7 @@ https://github.com/libsdl-org/SDL/releases
 
 Latest version up to this date 22.09.26
 ## Compiling
-You can just downlaod alredy compiled project.
+You can just download already compiled project.
 Or compile your self from source.
 
 To compile this project:
