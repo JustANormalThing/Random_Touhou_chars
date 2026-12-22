@@ -112,7 +112,16 @@ int main(void)
         {"Sumireko Usami","Cool_One"},
         {"Watatsuki no Yorihime","IDK",}
         {"Watatsuki no Toyohime","idk"},
-        {"Reisen","idk"} //89
+        {"Reisen","idk"},
+	{"Kosuzu Motoori","Also_One_Of_Favs_Reads_And_Detects"},
+	{"Hieda no Akyuu","She_IS_Still_Standing"},
+	{"",""},
+	{"",""},//93
+	{"",""},
+	{"",""},
+	{"",""},
+	{"",""},
+	{"",""}, //98
 
         
         
