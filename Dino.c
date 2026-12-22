@@ -5,7 +5,7 @@
 #include <SDL3/SDL.h>
 #include <SDL3_image/SDL_image.h>
 
-#define NUM_CHARACTERS  84
+#define NUM_CHARACTERS  100
 
 typedef struct {
     const char *name;
@@ -110,18 +110,21 @@ int main(void)
         {"Raiko Horikawa","IDK"},
         {"Kasen Ibaraki","Wild_Hermit_Or_Oni"},
         {"Sumireko Usami","Cool_One"},
-        {"Watatsuki no Yorihime","IDK",}
+        {"Watatsuki no Yorihime","IDK"},
         {"Watatsuki no Toyohime","idk"},
         {"Reisen","idk"},
-	{"Kosuzu Motoori","Also_One_Of_Favs_Reads_And_Detects"},
-	{"Hieda no Akyuu","She_IS_Still_Standing"},
-	{"",""},
-	{"",""},//93
-	{"",""},
-	{"",""},
-	{"",""},
-	{"",""},
-	{"",""}, //98
+	    {"Kosuzu Motoori","Also_One_Of_Favs_Reads_And_Detects"},
+	    {"Hieda no Akyuu","She_IS_Still_Standing"},
+	     {"T","1"},
+	     {"1","2"},//93
+	     {"2","3"},
+	     {"3","4"},
+	     {"4","5"},
+ 	     {"5","6"},
+	     {"6","7"} //100
+	     {"Test","Test"}
+	     {} 
+	
 
         
         
